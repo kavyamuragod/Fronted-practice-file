@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: lightblue;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        header{
+            background-color: aqua;
+            color: wheat;
+            text-align: center;
+            padding: 20px;
+        }
+        nav{
+            background-color: black;
+            text-align: center;
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+        .container{
+            background-color: white;
+            padding: 20px;
+            border-radius: 50px;
+            text-align: center;
+        }
+        img{
+            max-width: 100px;
+            height: auto;
+            border-radius: 30px;
+        }
+        @media(main-width:900px){
+            .container{
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+    
+
+        
+    </style>
+</head>
+<body>
+    <h1>Welcome to CSS Class</h1>
+    <p>We have completed responsive web disign
+      using for mobile</p>
+    <header>
+        <nav>
+            <a href="">home</a>
+            <a href="">About</a>
+            <a href="">services</a>
+            <a href="">conect</a>
+
+        </nav>
+        
+    </header>
+    <main>
+        <div class="container">
+            <div class="card">
+                <img src="https://www.timeout.com/usa/travel/best-mountain-views-us" alt="">
+                <h3>Mounain is very beautiful</h3>
+            </div>
+            <div>
+                <img src=https://picsum.photos/200/300?grayscale" alt="">
+                <h3>grayscal</h3>
+                <p>Get a grayscal image by appending?</p>
+            </div>
+            <div>
+                <img src="https://picsum.photos/id/237/200/300" alt="">
+                <h3>Blur</h3>
+                <p>get a blurred image by appending</p>
+            </div>
+        </div>
+    </main>
+    <footer>baglkot</footer>
+</body>
+</html>
